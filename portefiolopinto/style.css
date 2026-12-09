@@ -6,3 +6,34 @@
   margin: 0;
   padding: 0;
 }   
+
+
+.boitede-texte-rectangle-textecentrée {
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  padding: 1rem;
+  text-align: center;
+  width: 300px; /* Ajustez la largeur selon vos besoins */
+  margin: 0 auto; /* Centrer horizontalement */
+} 
+
+#toggle-btn {
+    background-color: #000000;
+    color: #ffffff;
+    padding: 10px 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    border: none;
+    border-radius: 8px;
+}
+
+.dark-mode-theme {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.dark-mode-theme #toggle-btn {
+    background-color: #ffffff;
+    color: #000000;
+}
